@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm  Ingabire Dalcove  👋  
 
-<!--
-**DalcoveDev/DalcoveDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  About Me  
+- 🌍 From Rwanda  
+- 💻 Passionate about Web Development, Busines, etc.  
+- 🚀 Currently learning python , shadcn and flutter 
+- 🎯 Goal: code for impact
+---
 
-Here are some ideas to get you started:
+##  Tech Stack
+```js
+const mySkills = {
+  frontend: ["React", "Next.js", "Vue"],
+  backend: ["Node.js", "Express"],
+  databases: ["MySQL", "MongoDB", "SQLite"],
+  tools: ["Git","Trae", "VS Code", "Docker", "Figma"]
+}
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
