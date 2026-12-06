@@ -1,9 +1,9 @@
 <h1 align="center">
-  Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="Developer gif" /> I'm Dalcove_Dev
+  Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="Developer gif" /> I'm Dalcove Ingabire
 </h1>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5BCDEC&center=true&vCenter=true&width=620&lines=Creative+Full-Stack+Engineer;Blending+Design%2C+AI+%26+Technology;Building+Next-Gen+UI+%26+3D+Motion;Founder+of+Pixatlas+%C2%B7+Genova+%C2%B7+Lernova" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5BCDEC&center=true&vCenter=true&width=720&lines=Software+Developer+%26+Digital+Product+Builder;Building+Digital+Solutions+%C2%B7+Exploring+Technology;Creating+Impact+in+Rwanda+%26+Africa+%F0%9F%8C%8D" alt="Typing SVG" />
 </h3>
 
 <p align="center">
@@ -26,26 +26,14 @@
 
 ## 📌 About Me
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
+I'm **Dalcove Ingabire**, a software developer and Digital Media Technology student passionate about building digital products that solve real-world problems. I work across web development, software engineering, and emerging technologies, with interests in AI, digital innovation, and human-centered design. I enjoy turning ideas into practical solutions, experimenting with new technologies, and building products that create meaningful impact in Rwanda and across Africa.
 
-💡 Creative Full-Stack Engineer blending **design**, **AI**, and **technology** to create intelligent, human-like interfaces.
+> 🌍 *Building digital solutions. Exploring technology. Creating impact.*
 
-🧠 Passionate about next-gen UI, AI tools, and 3D motion experiences.
-
-🛠 Building products that merge functionality, storytelling, and visual experience.
-
-🎯 Founder of **Pixatlas**, **Genova**, and **Lernova** — empowering innovation through tech.
-
-🌐 Open to collaborating on AI-driven products, immersive UI, and creative tooling.
-
-    </td>
-    <td width="45%" valign="top" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=dalcovedev&show_icons=true&theme=nightowl&hide_border=true&count_private=true&cache_seconds=86400" alt="dalcovedev's GitHub Stats" width="100%" />
-    </td>
-  </tr>
-</table>
+- 🔭 Currently learning, building, and collaborating on projects that connect technology with real-world needs.
+- 🌱 Exploring AI, automation, and intelligent agents.
+- 🎯 Goal: code for impact.
+- 🤝 Open to collaborating on digital products, AI-driven solutions, and human-centered design.
 
 ---
 
@@ -70,62 +58,16 @@
 
 ---
 
-## 🛠️ Languages & Tools
+## 🛠️ Skills
 
-> ### Programming Languages
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ### Frontend
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ### Backend
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ### Database
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ### DevOps & Cloud
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ### Tools
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" />
-</p>
+| Category | Technologies |
+| --- | --- |
+| **Languages** | JavaScript, Python, TypeScript |
+| **Frontend** | React, Next.js, HTML, CSS, Tailwind CSS |
+| **Backend** | Node.js, Django, REST APIs |
+| **Database** | MySQL, PostgreSQL |
+| **Tools** | Git, GitHub, Figma, VS Code |
+| **Exploring** | AI, automation, intelligent agents |
 
 ---
 
@@ -156,5 +98,5 @@
 </div>
 
 <p align="center">
-  <sub>Dalcove_Dev · creative dev remix · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+  <sub>Dalcove Ingabire · Software Developer & Digital Product Builder</sub>
 </p>
