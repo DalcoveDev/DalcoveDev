@@ -26,6 +26,12 @@
 
 ## 📌 About Me
 
+<p align="center">
+  <img src="https://github.com/DalcoveDev.png" alt="Dalcove Ingabire" width="120" style="border-radius: 50%;" />
+</p>
+
+> *"I try to quit code but not today."* — Dalcove_Dev
+
 I'm **Dalcove Ingabire**, a software developer and Digital Media Technology student passionate about building digital products that solve real-world problems. I work across web development, software engineering, and emerging technologies, with interests in AI, digital innovation, and human-centered design. I enjoy turning ideas into practical solutions, experimenting with new technologies, and building products that create meaningful impact in Rwanda and across Africa.
 
 > 🌍 *Building digital solutions. Exploring technology. Creating impact.*
@@ -74,10 +80,10 @@ I'm **Dalcove Ingabire**, a software developer and Digital Media Technology stud
 ## 🔗 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/himanshu-bisai-74557a254" target="_blank">
+  <a href="https://www.linkedin.com/in/ingabire-dalcove/" target="_blank">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;" />
   </a>
-  <a href="mailto:himanshu.bisai7075@gmail.com" target="_blank">
+  <a href="mailto:ingabiredalcove@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;" />
   </a>
   <a href="https://github.com/dalcovedev" target="_blank">
